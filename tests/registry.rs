@@ -6,7 +6,7 @@ use copy_any_ui::{DarkMode, KitId, map_theme, render_kit_css, resolve_design};
 use serde_json::{Map, Value, json};
 use std::collections::BTreeMap;
 use std::fs;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 const ROOT: &str = env!("CARGO_MANIFEST_DIR");
 const REDUCE: &str = "@media (prefers-reduced-motion: reduce)";
@@ -111,12 +111,25 @@ fn generate() -> BTreeMap<String, String> {
     files
 }
 
+fn json_files(dir: &Path) -> Vec<PathBuf> {
+    fs::read_dir(dir)
+        .unwrap()
+        .map(|entry| entry.unwrap().path())
+        .filter(|path| path.extension().is_some_and(|ext| ext == "json"))
+        .collect()
+}
+
 #[test]
 #[ignore = "writes the generated registry"]
 fn regenerate() {
     let dir = Path::new(ROOT).join("registry");
     let files = generate();
     fs::create_dir_all(&dir).unwrap();
+    for path in json_files(&dir) {
+        if !files.contains_key(path.file_name().unwrap().to_str().unwrap()) {
+            fs::remove_file(path).unwrap();
+        }
+    }
     for (name, data) in files {
         fs::write(dir.join(name), data).unwrap();
     }
@@ -130,15 +143,12 @@ fn gallery_is_current() {
         let actual = fs::read_to_string(dir.join(name)).unwrap_or_default();
         assert!(actual == *expected, "regenerate {name} with cargo test --test registry -- --ignored");
     }
-    for entry in fs::read_dir(dir).unwrap() {
-        let path = entry.unwrap().path();
-        if path.extension().is_some_and(|ext| ext == "json") {
-            assert!(
-                files.contains_key(path.file_name().unwrap().to_str().unwrap()),
-                "remove stale {}",
-                path.display()
-            );
-        }
+    for path in json_files(&dir) {
+        assert!(
+            files.contains_key(path.file_name().unwrap().to_str().unwrap()),
+            "remove stale {}",
+            path.display()
+        );
     }
 }
 

@@ -167,7 +167,9 @@ Already using shadcn/ui with Tailwind v4 and CSS variables? Add a theme directly
 npx shadcn@latest add https://raw.githubusercontent.com/poyrazavsever/copy-any-ui/main/registry/harbor.json
 ```
 
-Swap `harbor` for any [registry name](registry/registry.json). Each theme includes light and dark colours, local Fontsource packages and the `cui-hover`, `cui-press` and `cui-enter` utilities. Commit your stylesheet first. Installs through shadcn don't create a `copy-any-ui undo` backup.
+Swap `harbor` for any [registry name](registry/registry.json). Each theme includes light and dark colours, the radius, local Fontsource packages and the `cui-hover`, `cui-press` and `cui-enter` utilities. The design's type scale and its button, input and card sizes come only with `copy-any-ui apply`.
+
+Commit your stylesheet first, because `copy-any-ui undo` can't take back an install made through shadcn. Used `copy-any-ui apply` in this project before? Run `npx copy-any-ui undo` first, so the two themes don't mix.
 
 ## Your UI kit
 
