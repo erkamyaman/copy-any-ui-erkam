@@ -1,0 +1,148 @@
+{
+  "name": "splitflap",
+  "type": "registry:theme",
+  "title": "Splitflap",
+  "description": "A departure board at midnight. Pure black, white dot-matrix characters that scramble into place, one amber signal for the row that matters.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/familjen-grotesk",
+    "@fontsource-variable/martian-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "1.375rem",
+      "background": "oklch(0.939 0.007 97.355)",
+      "foreground": "oklch(0.182 0.002 106.597)",
+      "card": "oklch(0.915 0.008 98.887)",
+      "card-foreground": "oklch(0.182 0.002 106.597)",
+      "popover": "oklch(1 0 0)",
+      "popover-foreground": "oklch(0.182 0.002 106.597)",
+      "primary": "oklch(0.182 0.002 106.597)",
+      "primary-foreground": "oklch(0.967 0.007 97.352)",
+      "secondary": "oklch(0.965 0.004 106.715)",
+      "secondary-foreground": "oklch(0.182 0.002 106.597)",
+      "muted": "oklch(0.965 0.004 106.715)",
+      "muted-foreground": "oklch(0.508 0.009 98.94)",
+      "accent": "oklch(0.955 0.004 106.715)",
+      "accent-foreground": "oklch(0.182 0.002 106.597)",
+      "destructive": "oklch(0.501 0.178 28.705)",
+      "border": "oklch(0.915 0.004 106.643)",
+      "input": "oklch(0.9 0.004 106.643)",
+      "ring": "oklch(0.182 0.002 106.597)",
+      "chart-1": "oklch(0.182 0.002 106.597)",
+      "chart-2": "oklch(0.609 0.12 169.353)",
+      "chart-3": "oklch(0.621 0.12 241.353)",
+      "chart-4": "oklch(0.637 0.12 313.353)",
+      "chart-5": "oklch(0.638 0.12 25.353)",
+      "sidebar": "oklch(0.98 0.002 106.597)",
+      "sidebar-foreground": "oklch(0.182 0.002 106.597)",
+      "sidebar-primary": "oklch(0.182 0.002 106.597)",
+      "sidebar-primary-foreground": "oklch(0.967 0.007 97.352)",
+      "sidebar-accent": "oklch(0.955 0.004 106.715)",
+      "sidebar-accent-foreground": "oklch(0.182 0.002 106.597)",
+      "sidebar-border": "oklch(0.915 0.004 106.643)",
+      "sidebar-ring": "oklch(0.182 0.002 106.597)"
+    },
+    "dark": {
+      "background": "oklch(0.144 0.002 106.671)",
+      "foreground": "oklch(0.958 0.007 97.353)",
+      "card": "oklch(0.182 0.002 106.597)",
+      "card-foreground": "oklch(0.958 0.007 97.353)",
+      "popover": "oklch(0.182 0.002 106.597)",
+      "popover-foreground": "oklch(0.958 0.007 97.353)",
+      "primary": "oklch(0.958 0.007 97.353)",
+      "primary-foreground": "oklch(0.144 0.002 106.671)",
+      "secondary": "oklch(0.217 0.004 106.715)",
+      "secondary-foreground": "oklch(0.958 0.007 97.353)",
+      "muted": "oklch(0.217 0.004 106.715)",
+      "muted-foreground": "oklch(0.689 0.009 98.94)",
+      "accent": "oklch(0.217 0.004 106.715)",
+      "accent-foreground": "oklch(0.958 0.007 97.353)",
+      "destructive": "oklch(0.731 0.166 30.311)",
+      "border": "oklch(0.268 0.004 106.643)",
+      "input": "oklch(0.268 0.004 106.643)",
+      "ring": "oklch(0.958 0.007 97.353)",
+      "chart-1": "oklch(0.958 0.007 97.353)",
+      "chart-2": "oklch(0.75 0.12 169.353)",
+      "chart-3": "oklch(0.75 0.12 241.353)",
+      "chart-4": "oklch(0.75 0.12 313.353)",
+      "chart-5": "oklch(0.75 0.12 25.353)",
+      "sidebar": "oklch(0.182 0.002 106.597)",
+      "sidebar-foreground": "oklch(0.958 0.007 97.353)",
+      "sidebar-primary": "oklch(0.958 0.007 97.353)",
+      "sidebar-primary-foreground": "oklch(0.144 0.002 106.671)",
+      "sidebar-accent": "oklch(0.217 0.004 106.715)",
+      "sidebar-accent-foreground": "oklch(0.958 0.007 97.353)",
+      "sidebar-border": "oklch(0.268 0.004 106.643)",
+      "sidebar-ring": "oklch(0.958 0.007 97.353)"
+    },
+    "theme": {
+      "font-sans": "\"Familjen Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Familjen Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"Martian Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "220ms",
+      "default-transition-timing-function": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "ease-cui": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/familjen-grotesk\"": {},
+    "@import \"@fontsource-variable/martian-mono\"": {},
+    "html:root": {
+      "--font-sans": "\"Familjen Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"Familjen Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"Martian Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "90ms",
+      "--cui-duration-base": "220ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "480ms",
+      "--cui-ease-out": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)",
+      "--cui-enter-distance": "8px",
+      "--cui-press-scale": "0.97",
+      "--cui-hover-lift": "-1px",
+      "--cui-stagger": "40ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

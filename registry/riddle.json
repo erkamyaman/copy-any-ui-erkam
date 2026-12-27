@@ -1,0 +1,148 @@
+{
+  "name": "riddle",
+  "type": "registry:theme",
+  "title": "Riddle",
+  "description": "A deep teal one-question-at-a-time survey with cream type, coral answers, lettered options you pick from the keyboard and questions that slide up and down like a scroll of cards.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/epilogue",
+    "@fontsource-variable/reddit-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.875rem",
+      "background": "oklch(0.956 0.018 86.147)",
+      "foreground": "oklch(0.323 0.047 192.916)",
+      "card": "oklch(0.989 0.013 86.828)",
+      "card-foreground": "oklch(0.323 0.047 192.916)",
+      "popover": "oklch(1 0 0)",
+      "popover-foreground": "oklch(0.323 0.047 192.916)",
+      "primary": "oklch(0.55 0.16 35.424)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.965 0.03 191.769)",
+      "secondary-foreground": "oklch(0.323 0.047 192.916)",
+      "muted": "oklch(0.965 0.03 191.769)",
+      "muted-foreground": "oklch(0.487 0.029 189.926)",
+      "accent": "oklch(0.955 0.05 191.769)",
+      "accent-foreground": "oklch(0.323 0.047 192.916)",
+      "destructive": "oklch(0.501 0.178 28.705)",
+      "border": "oklch(0.869 0.027 85.668)",
+      "input": "oklch(0.9 0.02 191.895)",
+      "ring": "oklch(0.55 0.16 35.424)",
+      "chart-1": "oklch(0.55 0.16 35.424)",
+      "chart-2": "oklch(0.64 0.118 81.941)",
+      "chart-3": "oklch(0.633 0.136 107.105)",
+      "chart-4": "oklch(0.622 0.114 179.105)",
+      "chart-5": "oklch(0.636 0.145 251.105)",
+      "sidebar": "oklch(0.98 0.02 193.199)",
+      "sidebar-foreground": "oklch(0.323 0.047 192.916)",
+      "sidebar-primary": "oklch(0.55 0.16 35.424)",
+      "sidebar-primary-foreground": "oklch(1 0 0)",
+      "sidebar-accent": "oklch(0.955 0.05 191.769)",
+      "sidebar-accent-foreground": "oklch(0.323 0.047 192.916)",
+      "sidebar-border": "oklch(0.869 0.027 85.668)",
+      "sidebar-ring": "oklch(0.55 0.16 35.424)"
+    },
+    "dark": {
+      "background": "oklch(0.323 0.047 192.916)",
+      "foreground": "oklch(0.956 0.018 86.147)",
+      "card": "oklch(0.361 0.053 193.199)",
+      "card-foreground": "oklch(0.956 0.018 86.147)",
+      "popover": "oklch(0.361 0.053 193.199)",
+      "popover-foreground": "oklch(0.956 0.018 86.147)",
+      "primary": "oklch(0.729 0.17 35.105)",
+      "primary-foreground": "oklch(0.207 0.05 39.669)",
+      "secondary": "oklch(0.402 0.057 191.769)",
+      "secondary-foreground": "oklch(0.956 0.018 86.147)",
+      "muted": "oklch(0.402 0.057 191.769)",
+      "muted-foreground": "oklch(0.806 0.02 162.81)",
+      "accent": "oklch(0.402 0.057 191.769)",
+      "accent-foreground": "oklch(0.956 0.018 86.147)",
+      "destructive": "oklch(0.758 0.145 29.021)",
+      "border": "oklch(0.44 0.054 191.895)",
+      "input": "oklch(0.44 0.054 191.895)",
+      "ring": "oklch(0.729 0.17 35.105)",
+      "chart-1": "oklch(0.729 0.17 35.105)",
+      "chart-2": "oklch(0.843 0.118 81.941)",
+      "chart-3": "oklch(0.729 0.156 107.105)",
+      "chart-4": "oklch(0.729 0.133 179.105)",
+      "chart-5": "oklch(0.729 0.145 251.105)",
+      "sidebar": "oklch(0.361 0.053 193.199)",
+      "sidebar-foreground": "oklch(0.956 0.018 86.147)",
+      "sidebar-primary": "oklch(0.729 0.17 35.105)",
+      "sidebar-primary-foreground": "oklch(0.207 0.05 39.669)",
+      "sidebar-accent": "oklch(0.402 0.057 191.769)",
+      "sidebar-accent-foreground": "oklch(0.956 0.018 86.147)",
+      "sidebar-border": "oklch(0.44 0.054 191.895)",
+      "sidebar-ring": "oklch(0.729 0.17 35.105)"
+    },
+    "theme": {
+      "font-sans": "\"Epilogue Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Epilogue Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"Reddit Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "260ms",
+      "default-transition-timing-function": "cubic-bezier(0.2, 0.9, 0.3, 1)",
+      "ease-cui": "cubic-bezier(0.2, 0.9, 0.3, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/epilogue\"": {},
+    "@import \"@fontsource-variable/reddit-mono\"": {},
+    "html:root": {
+      "--font-sans": "\"Epilogue Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"Epilogue Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"Reddit Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "130ms",
+      "--cui-duration-base": "260ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "520ms",
+      "--cui-ease-out": "cubic-bezier(0.2, 0.9, 0.3, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)",
+      "--cui-enter-distance": "8px",
+      "--cui-press-scale": "0.97",
+      "--cui-hover-lift": "-1px",
+      "--cui-stagger": "40ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "copy-any-ui",
+  "homepage": "https://github.com/poyrazavsever/copy-any-ui",
+  "items": [
+    {
+      "name": "abode",
+      "type": "registry:theme",
+      "title": "Abode",
+      "description": "A soft mortgage-calculator widget on a pale pistachio backdrop, with a warm off-white card, a lavender result block holding a big light-weight monthly figure, and a candy gradient slider that ends in a magenta pill."
+    },
+    {
+      "name": "almanac",
+      "type": "registry:theme",
+      "title": "Almanac",
+      "description": "A calm, editorial changelog on paper-white stock. Black ink, a serif for headlines, a sturdy grotesk for the facts, and one signal red that marks what is new and where you are."
+    },
+    {
+      "name": "atlas",
+      "type": "registry:theme",
+      "title": "Atlas",
+      "description": "A warm grey travel page with one near-black boarding pass as its hero, huge airport codes that roll into place like a departures board, and a single signal orange for the things you press."
+    },
+    {
+      "name": "basket",
+      "type": "registry:theme",
+      "title": "Basket",
+      "description": "A fresh grocery-app look on a pale mint-to-cream wash, with deep leaf-green pill buttons, round green plus buttons, off-white produce tiles and a bold rounded geometric sans where one green phrase carries the headline."
+    },
+    {
+      "name": "beacon",
+      "type": "registry:theme",
+      "title": "Beacon",
+      "description": "A quiet, neutral command palette floating over a misty olive landscape, with a near-white panel, plain-text tabs, grouped rows in slightly darker inset blocks and small grey key caps; no colour except a restrained olive for focus."
+    },
+    {
+      "name": "bezier",
+      "type": "registry:theme",
+      "title": "Bezier",
+      "description": "A vector tool's own construction lines as a style. White paper, pale grey fills, hairline outlines with anchors and handles left showing, and one selection blue."
+    },
+    {
+      "name": "billfold",
+      "type": "registry:theme",
+      "title": "Billfold",
+      "description": "A playful dark wallet look with warm off-white type, a coral button and a fan of richly coloured payment cards that spring to the front, tilt under the pointer and roll their balances."
+    },
+    {
+      "name": "blockprint",
+      "type": "registry:theme",
+      "title": "Blockprint",
+      "description": "A neobrutalist interface on warm grey paper, with thick black outlines, hard shadows, flat colour blocks and big serif numbers."
+    },
+    {
+      "name": "brass",
+      "type": "registry:theme",
+      "title": "Brass",
+      "description": "Dark checkout windows in charcoal and pale gold. Mono labels with wide tracking, hairline rules, and gold only on what is chosen or pressed."
+    },
+    {
+      "name": "broadsheet",
+      "type": "registry:theme",
+      "title": "Broadsheet",
+      "description": "A quiet-news front page on warm newsprint, with a high-contrast serif masthead whose O is a waxing moon, justified columns and a drop cap."
+    },
+    {
+      "name": "cassette",
+      "type": "registry:theme",
+      "title": "Cassette",
+      "description": "A warm cream-and-orange music section built around a drawn cassette tape, with spinning reels, a 3D side flip, a soft serif and mono track times."
+    },
+    {
+      "name": "chime",
+      "type": "registry:theme",
+      "title": "Chime",
+      "description": "A calm, light-grey developer-tool section built around a stack of compact white toasts, each with a dot-matrix progress glyph and a soft blue pill action."
+    },
+    {
+      "name": "chorus",
+      "type": "registry:theme",
+      "title": "Chorus",
+      "description": "Customer stories on pale stone, with a grid of greyscale portrait tiles, one tangerine highlight and a white quote card resting on the grid."
+    },
+    {
+      "name": "citrus",
+      "type": "registry:theme",
+      "title": "Citrus",
+      "description": "A bold, energetic interface in black and electric lime, with a tangerine kick."
+    },
+    {
+      "name": "courier",
+      "type": "registry:theme",
+      "title": "Courier",
+      "description": "A loud, neo-brutal delivery tracker. Sunshine yellow canvas, white cards with thick black outlines and hard offset shadows, chunky grotesque numbers and one tomato red for anything urgent."
+    },
+    {
+      "name": "cue",
+      "type": "registry:theme",
+      "title": "Cue",
+      "description": "A lush, illustrated jungle look for a study app, with a deep forest-green canvas framed by drawn leaves, vines and a teal river, a soft cream serif headline and clean white quiz cards with deep green pill buttons."
+    },
+    {
+      "name": "darkroom",
+      "type": "registry:theme",
+      "title": "Darkroom",
+      "description": "A quiet charcoal photo-editing section where the picture is the only colour, with amber split handles, film preset chips, thin sliders and a live RGB histogram."
+    },
+    {
+      "name": "dewpoint",
+      "type": "registry:theme",
+      "title": "Dewpoint",
+      "description": "A warm habit-coaching landing page on oat paper, with chunky grotesque headings, lilac and chocolate stripes and colour-blocked stat tiles with geometric patterns."
+    },
+    {
+      "name": "dispatch",
+      "type": "registry:theme",
+      "title": "Dispatch",
+      "description": "An editorial journal in white and black, with heavy condensed upper-case headings, square corners, faint hairline arcs and tall dark cover cards."
+    },
+    {
+      "name": "docket",
+      "type": "registry:theme",
+      "title": "Docket",
+      "description": "A scheduling product in lavender-white, with pastel event blocks carrying a thick coloured bar, a red now-line and a rounded grotesque."
+    },
+    {
+      "name": "dusk",
+      "type": "registry:theme",
+      "title": "Dusk",
+      "description": "A dark interface in deep violet, with warm amber buttons and lavender highlights."
+    },
+    {
+      "name": "exhale",
+      "type": "registry:theme",
+      "title": "Exhale",
+      "description": "A calm, flat breathing-exercise look where the whole screen is one colour that changes with the breath, muted sage to breathe in, warm orange to breathe out and off-white when paused, with flat concentric rings, a soft rounded sans and one big round button."
+    },
+    {
+      "name": "fernleaf",
+      "type": "registry:theme",
+      "title": "Fernleaf",
+      "description": "A plain desktop settings window floating over layered fern fronds. White panel, grey controls, coral for the app's own touches, and a backdrop that sways."
+    },
+    {
+      "name": "fieldbook",
+      "type": "registry:theme",
+      "title": "Fieldbook",
+      "description": "A botanist's survey ledger on parchment, with typewriter labels, one copperplate script for specimen names, faded maps and hand-drawn plates."
+    },
+    {
+      "name": "fixture",
+      "type": "registry:theme",
+      "title": "Fixture",
+      "description": "A dark slate live-score match centre, with a stadium-blue header, a big white score, hairline-bordered cards and periwinkle and sky blue for the two sides of every chart."
+    },
+    {
+      "name": "folio",
+      "type": "registry:theme",
+      "title": "Folio",
+      "description": "A small publisher's catalogue on pale stone paper, with condensed italic serif titles, bracketed mono labels and painted landscapes behind the products."
+    },
+    {
+      "name": "frost",
+      "type": "registry:theme",
+      "title": "Frost",
+      "description": "A dark glassmorphic interface in graphite, with frosted panels, hairline light edges and a soft periwinkle accent."
+    },
+    {
+      "name": "gauge",
+      "type": "registry:theme",
+      "title": "Gauge",
+      "description": "Pixel-retro instruments on soft grey modules, with dot-matrix numerals, thin analogue dials and a single red indicator."
+    },
+    {
+      "name": "gavel",
+      "type": "registry:theme",
+      "title": "Gavel",
+      "description": "A white, gallery-quiet auction lot page in black ink, where the only colour is the artwork. Heavy italic grotesk titles, outlined pill chips, thin-line icons beside right-aligned values and one big black \"Place a Bid\" pill."
+    },
+    {
+      "name": "gouache",
+      "type": "registry:theme",
+      "title": "Gouache",
+      "description": "A painted seaside behind frosted paper. Cream and deep sea blue, a soft serif, ochre details and a fine dithered dot texture that fades over the paint."
+    },
+    {
+      "name": "guild",
+      "type": "registry:theme",
+      "title": "Guild",
+      "description": "A high-contrast black careers section with a big rolling role count, electric blue actions, sage team tags, mono salary bands and rows that open into an inline application."
+    },
+    {
+      "name": "harbor",
+      "type": "registry:theme",
+      "title": "Harbor",
+      "description": "A calm, sea-washed interface with deep navy ink and a single coral accent."
+    },
+    {
+      "name": "hopper",
+      "type": "registry:theme",
+      "title": "Hopper",
+      "description": "A calm, near-white upload card with a dashed drop zone, crisp black text, one cobalt action colour and small tinted file-type tiles like icons in a folder."
+    },
+    {
+      "name": "isle",
+      "type": "registry:theme",
+      "title": "Isle",
+      "description": "Soft silver page with the top of a big black phone as the stage, where a pill-shaped island stretches and squashes between live activities with springy, bouncy motion."
+    },
+    {
+      "name": "joinery",
+      "type": "registry:theme",
+      "title": "Joinery",
+      "description": "A gallery-white furniture store with one sculptural object centre-stage, a geometric sans wordmark, a pale spec sheet and a single black button."
+    },
+    {
+      "name": "kern",
+      "type": "registry:theme",
+      "title": "Kern",
+      "description": "A type-engineering look on near-black, with a fine pixel grid, thin red metric guides, mono readouts in the corners and very large white grotesk type."
+    },
+    {
+      "name": "lanyard",
+      "type": "registry:theme",
+      "title": "Lanyard",
+      "description": "A playful conference-badge look. Off-white canvas, ink-black type in a wide display face, and cover art made of soft orange, pink and blue colour blooms on big 24px corners."
+    },
+    {
+      "name": "larch",
+      "type": "registry:theme",
+      "title": "Larch",
+      "description": "A pale, airy pricing page that floats over a drawn landscape of sky, hills and grass, with grey two-tone headlines, hairline plan columns and a blueprint grid underneath."
+    },
+    {
+      "name": "larder",
+      "type": "registry:theme",
+      "title": "Larder",
+      "description": "A retro-bold cookbook look. Cream, bottle-green and sunshine-yellow panels sit on a dark brown frame, the green ones covered in a faint doodle pattern, with a chunky soft serif whose italic words turn orange-red and drawn food breaking out of the panels."
+    },
+    {
+      "name": "latch",
+      "type": "registry:theme",
+      "title": "Latch",
+      "description": "A near-black sign-in look on a fine dot grid, with big white mono digits in square cells and a single acid green that only appears when something succeeds."
+    },
+    {
+      "name": "lattice",
+      "type": "registry:theme",
+      "title": "Lattice",
+      "description": "A personal-site look on very dark grey, with dim group headings, plain rows on hairlines and a contributions grid in violet squares."
+    },
+    {
+      "name": "ledger",
+      "type": "registry:theme",
+      "title": "Ledger",
+      "description": "A bright, polished interface for payments and finance, with deep navy type and a violet-blue action colour. Inspired by Stripe."
+    },
+    {
+      "name": "lineup",
+      "type": "registry:theme",
+      "title": "Lineup",
+      "description": "A loud festival-poster hero on warm cream, with a giant cropped ultra-condensed black wordmark, acid lime and hot magenta accents, square black-bordered boxes and tiny mono caps labels."
+    },
+    {
+      "name": "lodge",
+      "type": "registry:theme",
+      "title": "Lodge",
+      "description": "A calm, warm cabin-booking page. Sand and terracotta, a soft serif for prices and dates, a little painted cabin with smoke curling from its chimney beside a two-month calendar."
+    },
+    {
+      "name": "marginalia",
+      "type": "registry:theme",
+      "title": "Marginalia",
+      "description": "A dark, grain-textured hero with a bookish serif headline, one word in warm ember orange, and small source nodes wired to the text by thin drawn lines."
+    },
+    {
+      "name": "marquee",
+      "type": "registry:theme",
+      "title": "Marquee",
+      "description": "A studio showreel set in type. Pure black, cream letters, a giant italic serif headline whose last word keeps rolling, and one tomato band of project names running across the page."
+    },
+    {
+      "name": "matinee",
+      "type": "registry:theme",
+      "title": "Matinee",
+      "description": "A deep navy cinema booking screen set inside a bright blue backdrop, with a 24px rounded window, a row of date tiles, a curved screen line over a grid of small rounded seats and one clean medium-blue for everything you pick."
+    },
+    {
+      "name": "meadow",
+      "type": "registry:theme",
+      "title": "Meadow",
+      "description": "A warm, outdoorsy interface on oat-coloured paper, with sage green actions and a touch of honey."
+    },
+    {
+      "name": "murmur",
+      "type": "registry:theme",
+      "title": "Murmur",
+      "description": "An FAQ told as a chat thread, with dark grey question bubbles and answers that type themselves out in a deep orange bubble from the other side."
+    },
+    {
+      "name": "nightshift",
+      "type": "registry:theme",
+      "title": "Nightshift",
+      "description": "A focused dark interface for product teams, with graphite surfaces and a soft indigo accent. Inspired by Linear."
+    },
+    {
+      "name": "notebook",
+      "type": "registry:theme",
+      "title": "Notebook",
+      "description": "A quiet, document-first interface with soft warm greys and plain black text. Inspired by Notion."
+    },
+    {
+      "name": "orbit",
+      "type": "registry:theme",
+      "title": "Orbit",
+      "description": "A restrained studio hero on pure white, with one short sentence, a tiny black button and a slow spiral of oval project thumbnails that smear into colour at the edge."
+    },
+    {
+      "name": "paper",
+      "type": "registry:theme",
+      "title": "Paper",
+      "description": "An editorial interface set like a printed magazine, with serif type on cream and an oxblood accent."
+    },
+    {
+      "name": "parcel",
+      "type": "registry:theme",
+      "title": "Parcel",
+      "description": "A waitlist hero on warm off-white, with a tight two-line headline and kraft cardboard boxes that drop in, squash and stack."
+    },
+    {
+      "name": "parley",
+      "type": "registry:theme",
+      "title": "Parley",
+      "description": "A playful, friendly messenger floating over a dusk landscape. A white chat panel with very round pink and cyan bubbles, bouncy typing dots and reactions that pop."
+    },
+    {
+      "name": "pocket",
+      "type": "registry:theme",
+      "title": "Pocket",
+      "description": "A playful pastel-lavender app-launch look with deep plum type, an electric violet button and butter-yellow highlights, built around a rounded phone that bounces between screens."
+    },
+    {
+      "name": "podium",
+      "type": "registry:theme",
+      "title": "Podium",
+      "description": "A storybook quiz-game leaderboard set in a flat vector countryside of sage sky, rounded green hills and puffy clouds, with a chunky outlined wordmark, a pale sky-blue game window in a thick leaf-green bezel, cream pill rows and one saturated blue row for you."
+    },
+    {
+      "name": "postmark",
+      "type": "registry:theme",
+      "title": "Postmark",
+      "description": "A moody, quiet studio contact page. Dark green-grey dusk over a misty field with a lone cabin, cream type in a plain grotesk with italic serif accents, and a letter that folds, gets stamped and flies off."
+    },
+    {
+      "name": "potluck",
+      "type": "registry:theme",
+      "title": "Potluck",
+      "description": "A cream page in a thick sunflower frame, a warm serif headline with little round mascots between the words, and chunky pills that press down like keys."
+    },
+    {
+      "name": "prism",
+      "type": "registry:theme",
+      "title": "Prism",
+      "description": "A crisp colour-tool look. Neutral white chrome and black ink step aside so the palette carries all the colour, set in a geometric sans with a mono for values, on 14px corners."
+    },
+    {
+      "name": "quire",
+      "type": "registry:theme",
+      "title": "Quire",
+      "description": "A bold, literary three-colour e-reader. Warm greige paper, near-black screens and one signal red, a classic book serif set big and tight, tiny grotesk labels with decimal numbering, and flat graphic book covers built from eyes, keyholes and stripes."
+    },
+    {
+      "name": "relay",
+      "type": "registry:theme",
+      "title": "Relay",
+      "description": "A dense near-black developer playground with hairline panels and square-ish corners, one magenta-to-violet glow behind the input area, a teal action button, green checkboxes and monospace JSON. Technical and quiet, with exactly two loud colours."
+    },
+    {
+      "name": "remark",
+      "type": "registry:theme",
+      "title": "Remark",
+      "description": "A friendly lilac-grey discussion section with round white cards, a violet accent, threaded replies on soft connector lines and a pink heart that bursts when you like something."
+    },
+    {
+      "name": "ribbon",
+      "type": "registry:theme",
+      "title": "Ribbon",
+      "description": "A hushed writing-app page in warm white, with a light serif headline, small black pills and a typewriter that types on its own sheet."
+    },
+    {
+      "name": "riddle",
+      "type": "registry:theme",
+      "title": "Riddle",
+      "description": "A deep teal one-question-at-a-time survey with cream type, coral answers, lettered options you pick from the keyboard and questions that slide up and down like a scroll of cards."
+    },
+    {
+      "name": "rolodex",
+      "type": "registry:theme",
+      "title": "Rolodex",
+      "description": "A warm, paper-white onboarding system with a literary serif, plain grotesk text and one ember-orange line that carries data from source to list."
+    },
+    {
+      "name": "roster",
+      "type": "registry:theme",
+      "title": "Roster",
+      "description": "A dark team section set as a column of large names; the one you point at lights up, its role rises in beside it and a drawn portrait wipes into view."
+    },
+    {
+      "name": "rsvp",
+      "type": "registry:theme",
+      "title": "RSVP",
+      "description": "A clean white events panel floating on a motion-blurred backdrop, with calendar-tile dates, soft blue status pills and rows that open into details."
+    },
+    {
+      "name": "scatter",
+      "type": "registry:theme",
+      "title": "Scatter",
+      "description": "A photo-print gallery in near-black and bone, with white-bordered square prints hung on a curved wall, a high-contrast serif and a wide mono."
+    },
+    {
+      "name": "slate",
+      "type": "registry:theme",
+      "title": "Slate",
+      "description": "A professional, neutral interface for business tools, with cool greys and a confident blue."
+    },
+    {
+      "name": "sorbet",
+      "type": "registry:theme",
+      "title": "Sorbet",
+      "description": "A playful pastel interface with raspberry buttons, mango highlights and big friendly curves."
+    },
+    {
+      "name": "splice",
+      "type": "registry:theme",
+      "title": "Splice",
+      "description": "A calm, dense charcoal video-editor timeline, with tiny grey labels, hairline separators and clips in salmon, violet, teal and sage, each carrying its own thumbnail strip or waveform."
+    },
+    {
+      "name": "splitflap",
+      "type": "registry:theme",
+      "title": "Splitflap",
+      "description": "A departure board at midnight. Pure black, white dot-matrix characters that scramble into place, one amber signal for the row that matters."
+    },
+    {
+      "name": "sprout",
+      "type": "registry:theme",
+      "title": "Sprout",
+      "description": "A bright consumer-finance landing style on white, with a big leaf-green panel dotted at its edges, bold geometric headings and notification cards that pop in."
+    },
+    {
+      "name": "strata",
+      "type": "registry:theme",
+      "title": "Strata",
+      "description": "An infrastructure company's story wall on a white, ruled page, with tall solid-colour cards whose big initials are drawn from thin vertical lines."
+    },
+    {
+      "name": "sundown",
+      "type": "registry:theme",
+      "title": "Sundown",
+      "description": "An 80s automotive interface in warm near-black and sand, with burnt-orange accents, wide geometric type and thin pinstripes."
+    },
+    {
+      "name": "swatch",
+      "type": "registry:theme",
+      "title": "Swatch",
+      "description": "A bright, sporty product-customizer hero on cool off-white, with a huge heavy black headline, small mono caps labels, a candy sky-and-coral sneaker on a soft floor shadow and one solid green buy button."
+    },
+    {
+      "name": "switchboard",
+      "type": "registry:theme",
+      "title": "Switchboard",
+      "description": "A white integrations section with a book-serif headline over a flat, poster-like band split into dotted cobalt and lilac fields, where two big drawn tubes pass a stream of pixel squares through a round hub."
+    },
+    {
+      "name": "tally",
+      "type": "registry:theme",
+      "title": "Tally",
+      "description": "An invoicing moment in cool paper greys, with a chunky white date block, sharp mono numerals and one red rubber stamp."
+    },
+    {
+      "name": "terminal",
+      "type": "registry:theme",
+      "title": "Terminal",
+      "description": "A crisp dark interface in monospace, with phosphor green actions and an amber highlight."
+    },
+    {
+      "name": "terrarium",
+      "type": "registry:theme",
+      "title": "Terrarium",
+      "description": "An airy plant-care look on a soft aqua-mint backdrop, with white rounded screens, pale mint and cream tiles, hand-drawn plants and little flower strips, and one warm orange for whatever is selected."
+    },
+    {
+      "name": "tidepool",
+      "type": "registry:theme",
+      "title": "Tidepool",
+      "description": "A dark bento interface of teal tiles with cyan and green charts and one big number per tile; light mode turns the page ice blue."
+    },
+    {
+      "name": "trailhead",
+      "type": "registry:theme",
+      "title": "Trailhead",
+      "description": "A dense, high-contrast dark roadmap window set on a warm apricot backdrop, with thick rounded timeline bars in electric violet, hot magenta and golden yellow, a red today line and crisp grotesk type."
+    },
+    {
+      "name": "trellis",
+      "type": "registry:theme",
+      "title": "Trellis",
+      "description": "A light, tidy project board on a soft mint-grey backdrop, with a white app window, a slim icon rail, butter-yellow active pills and four fully tinted pastel columns of white task cards with thin teal progress bars."
+    },
+    {
+      "name": "tumbler",
+      "type": "registry:theme",
+      "title": "Tumbler",
+      "description": "A charcoal device widget on pale grey, with a blurred number wheel, round humanist digits and one bright green pill."
+    },
+    {
+      "name": "versus",
+      "type": "registry:theme",
+      "title": "Versus",
+      "description": "A dark navy plan comparison with slate surfaces, one mint signal, mono values, checks that draw themselves column by column and a highlight slab that slides to the plan you point at."
+    },
+    {
+      "name": "viaduct",
+      "type": "registry:theme",
+      "title": "Viaduct",
+      "description": "A Victorian engraving on warm paper, with sepia ink, an old-style serif with ink-trap character and fine line hatching instead of fills."
+    },
+    {
+      "name": "voltage",
+      "type": "registry:theme",
+      "title": "Voltage",
+      "description": "A near-black chart showcase with one electric lime, flat chart cards, bars that grow, funnels that sweep in stage by stage and radars that draw their own outline."
+    },
+    {
+      "name": "wavelength",
+      "type": "registry:theme",
+      "title": "Wavelength",
+      "description": "A near-black three-panel podcast player with one cream chapters panel, a lime play button and a queue colour-coded by show in orange, sky, pink and violet. Clean sans, small mono timestamps, playful colour on a calm dark ground."
+    },
+    {
+      "name": "waypoint",
+      "type": "registry:theme",
+      "title": "Waypoint",
+      "description": "An editorial travel-journal look in cream paper and forest green, with a soft serif, mono times and terracotta marks, built around a day-by-day itinerary and a hand-drawn coastline map."
+    }
+  ]
+}

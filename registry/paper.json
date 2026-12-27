@@ -1,0 +1,157 @@
+{
+  "name": "paper",
+  "type": "registry:theme",
+  "title": "Paper",
+  "description": "An editorial interface set like a printed magazine, with serif type on cream and an oxblood accent.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/source-serif-4",
+    "@fontsource-variable/fraunces",
+    "@fontsource/ibm-plex-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.25rem",
+      "background": "oklch(0.98 0.01 87.47)",
+      "foreground": "oklch(0.207 0.008 67.392)",
+      "card": "oklch(0.994 0.007 88.641)",
+      "card-foreground": "oklch(0.207 0.008 67.392)",
+      "popover": "oklch(0.994 0.007 88.641)",
+      "popover-foreground": "oklch(0.207 0.008 67.392)",
+      "primary": "oklch(0.44 0.131 33.767)",
+      "primary-foreground": "oklch(0.994 0.007 88.641)",
+      "secondary": "oklch(0.944 0.016 86.426)",
+      "secondary-foreground": "oklch(0.207 0.008 67.392)",
+      "muted": "oklch(0.944 0.016 86.426)",
+      "muted-foreground": "oklch(0.475 0.017 74.253)",
+      "accent": "oklch(0.944 0.016 86.426)",
+      "accent-foreground": "oklch(0.207 0.008 67.392)",
+      "destructive": "oklch(0.472 0.163 29.573)",
+      "border": "oklch(0.897 0.022 83.263)",
+      "input": "oklch(0.897 0.022 83.263)",
+      "ring": "oklch(0.44 0.131 33.767)",
+      "chart-1": "oklch(0.44 0.131 33.767)",
+      "chart-2": "oklch(0.615 0.121 81.712)",
+      "chart-3": "oklch(0.5 0.092 177.767)",
+      "chart-4": "oklch(0.5 0.131 249.767)",
+      "chart-5": "oklch(0.5 0.131 321.767)",
+      "sidebar": "oklch(0.964 0.01 87.166)",
+      "sidebar-foreground": "oklch(0.207 0.008 67.392)",
+      "sidebar-primary": "oklch(0.44 0.131 33.767)",
+      "sidebar-primary-foreground": "oklch(0.994 0.007 88.641)",
+      "sidebar-accent": "oklch(0.944 0.016 86.426)",
+      "sidebar-accent-foreground": "oklch(0.207 0.008 67.392)",
+      "sidebar-border": "oklch(0.897 0.022 83.263)",
+      "sidebar-ring": "oklch(0.44 0.131 33.767)"
+    },
+    "dark": {
+      "background": "oklch(0.189 0.009 75.063)",
+      "foreground": "oklch(0.933 0.02 84.591)",
+      "card": "oklch(0.205 0.007 88.641)",
+      "card-foreground": "oklch(0.933 0.02 84.591)",
+      "popover": "oklch(0.205 0.007 88.641)",
+      "popover-foreground": "oklch(0.933 0.02 84.591)",
+      "primary": "oklch(0.736 0.107 41.052)",
+      "primary-foreground": "oklch(0.2 0.031 40.155)",
+      "secondary": "oklch(0.27 0.016 86.426)",
+      "secondary-foreground": "oklch(0.933 0.02 84.591)",
+      "muted": "oklch(0.27 0.016 86.426)",
+      "muted-foreground": "oklch(0.72 0.017 74.253)",
+      "accent": "oklch(0.285 0.016 86.426)",
+      "accent-foreground": "oklch(0.933 0.02 84.591)",
+      "destructive": "oklch(0.734 0.131 28.08)",
+      "border": "oklch(0.3 0.02 83.263)",
+      "input": "oklch(0.33 0.02 83.263)",
+      "ring": "oklch(0.736 0.107 41.052)",
+      "chart-1": "oklch(0.736 0.107 41.052)",
+      "chart-2": "oklch(0.615 0.121 81.712)",
+      "chart-3": "oklch(0.5 0.092 177.767)",
+      "chart-4": "oklch(0.5 0.131 249.767)",
+      "chart-5": "oklch(0.509 0.131 321.767)",
+      "sidebar": "oklch(0.2 0.01 87.166)",
+      "sidebar-foreground": "oklch(0.933 0.02 84.591)",
+      "sidebar-primary": "oklch(0.736 0.107 41.052)",
+      "sidebar-primary-foreground": "oklch(0.2 0.031 40.155)",
+      "sidebar-accent": "oklch(0.285 0.016 86.426)",
+      "sidebar-accent-foreground": "oklch(0.933 0.02 84.591)",
+      "sidebar-border": "oklch(0.3 0.02 83.263)",
+      "sidebar-ring": "oklch(0.736 0.107 41.052)"
+    },
+    "theme": {
+      "font-sans": "\"Source Serif 4 Variable\", ui-serif, Georgia, serif",
+      "font-heading": "\"Fraunces Variable\", ui-serif, Georgia, serif",
+      "font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "220ms",
+      "default-transition-timing-function": "cubic-bezier(0.25, 1, 0.5, 1)",
+      "ease-cui": "cubic-bezier(0.25, 1, 0.5, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/source-serif-4\"": {},
+    "@import \"@fontsource-variable/fraunces\"": {},
+    "@import \"@fontsource/ibm-plex-mono/400.css\"": {},
+    "@import \"@fontsource/ibm-plex-mono/500.css\"": {},
+    "@import \"@fontsource/ibm-plex-mono/600.css\"": {},
+    "html:root": {
+      "--font-sans": "\"Source Serif 4 Variable\", ui-serif, Georgia, serif",
+      "--font-heading": "\"Fraunces Variable\", ui-serif, Georgia, serif",
+      "--font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "@layer base": {
+      "h1, h2, h3, h4": {
+        "font-family": "var(--font-heading)"
+      }
+    },
+    ":root": {
+      "--cui-duration-fast": "140ms",
+      "--cui-duration-base": "220ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "360ms",
+      "--cui-ease-out": "cubic-bezier(0.25, 1, 0.5, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)",
+      "--cui-enter-distance": "4px",
+      "--cui-press-scale": "0.99",
+      "--cui-hover-lift": "0px",
+      "--cui-stagger": "30ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "name": "versus",
+  "type": "registry:theme",
+  "title": "Versus",
+  "description": "A dark navy plan comparison with slate surfaces, one mint signal, mono values, checks that draw themselves column by column and a highlight slab that slides to the plan you point at.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/outfit",
+    "@fontsource-variable/spline-sans-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.875rem",
+      "background": "oklch(1 0 0)",
+      "foreground": "oklch(0.177 0.034 269.559)",
+      "card": "oklch(0.973 0.006 264.533)",
+      "card-foreground": "oklch(0.177 0.034 269.559)",
+      "popover": "oklch(1 0 0)",
+      "popover-foreground": "oklch(0.177 0.034 269.559)",
+      "primary": "oklch(0.177 0.034 269.559)",
+      "primary-foreground": "oklch(0.866 0.154 162.719)",
+      "secondary": "oklch(0.965 0.016 267.772)",
+      "secondary-foreground": "oklch(0.177 0.034 269.559)",
+      "muted": "oklch(0.965 0.016 267.772)",
+      "muted-foreground": "oklch(0.49 0.044 266.88)",
+      "accent": "oklch(0.955 0.021 267.772)",
+      "accent-foreground": "oklch(0.177 0.034 269.559)",
+      "destructive": "oklch(0.537 0.19 21.009)",
+      "border": "oklch(0.921 0.013 266.696)",
+      "input": "oklch(0.9 0.02 266.873)",
+      "ring": "oklch(0.177 0.034 269.559)",
+      "chart-1": "oklch(0.177 0.034 269.559)",
+      "chart-2": "oklch(0.663 0.14 234.719)",
+      "chart-3": "oklch(0.686 0.154 306.719)",
+      "chart-4": "oklch(0.688 0.151 18.719)",
+      "chart-5": "oklch(0.67 0.137 90.719)",
+      "sidebar": "oklch(0.98 0.009 266.549)",
+      "sidebar-foreground": "oklch(0.177 0.034 269.559)",
+      "sidebar-primary": "oklch(0.177 0.034 269.559)",
+      "sidebar-primary-foreground": "oklch(0.866 0.154 162.719)",
+      "sidebar-accent": "oklch(0.955 0.021 267.772)",
+      "sidebar-accent-foreground": "oklch(0.177 0.034 269.559)",
+      "sidebar-border": "oklch(0.921 0.013 266.696)",
+      "sidebar-ring": "oklch(0.177 0.034 269.559)"
+    },
+    "dark": {
+      "background": "oklch(0.177 0.034 269.559)",
+      "foreground": "oklch(0.943 0.013 266.698)",
+      "card": "oklch(0.221 0.041 266.549)",
+      "card-foreground": "oklch(0.943 0.013 266.698)",
+      "popover": "oklch(0.221 0.041 266.549)",
+      "popover-foreground": "oklch(0.943 0.013 266.698)",
+      "primary": "oklch(0.866 0.154 162.719)",
+      "primary-foreground": "oklch(0.174 0.028 164.571)",
+      "secondary": "oklch(0.266 0.054 267.772)",
+      "secondary-foreground": "oklch(0.943 0.013 266.698)",
+      "muted": "oklch(0.266 0.054 267.772)",
+      "muted-foreground": "oklch(0.686 0.042 266.342)",
+      "accent": "oklch(0.266 0.054 267.772)",
+      "accent-foreground": "oklch(0.943 0.013 266.698)",
+      "destructive": "oklch(0.737 0.162 16.81)",
+      "border": "oklch(0.296 0.048 266.873)",
+      "input": "oklch(0.296 0.048 266.873)",
+      "ring": "oklch(0.866 0.154 162.719)",
+      "chart-1": "oklch(0.866 0.154 162.719)",
+      "chart-2": "oklch(0.75 0.151 234.719)",
+      "chart-3": "oklch(0.75 0.154 306.719)",
+      "chart-4": "oklch(0.75 0.151 18.719)",
+      "chart-5": "oklch(0.75 0.153 90.719)",
+      "sidebar": "oklch(0.221 0.041 266.549)",
+      "sidebar-foreground": "oklch(0.943 0.013 266.698)",
+      "sidebar-primary": "oklch(0.866 0.154 162.719)",
+      "sidebar-primary-foreground": "oklch(0.174 0.028 164.571)",
+      "sidebar-accent": "oklch(0.266 0.054 267.772)",
+      "sidebar-accent-foreground": "oklch(0.943 0.013 266.698)",
+      "sidebar-border": "oklch(0.296 0.048 266.873)",
+      "sidebar-ring": "oklch(0.866 0.154 162.719)"
+    },
+    "theme": {
+      "font-sans": "\"Outfit Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Outfit Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"Spline Sans Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "320ms",
+      "default-transition-timing-function": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "ease-cui": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/outfit\"": {},
+    "@import \"@fontsource-variable/spline-sans-mono\"": {},
+    "html:root": {
+      "--font-sans": "\"Outfit Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"Outfit Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"Spline Sans Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "160ms",
+      "--cui-duration-base": "320ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "640ms",
+      "--cui-ease-out": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)",
+      "--cui-enter-distance": "8px",
+      "--cui-press-scale": "0.97",
+      "--cui-hover-lift": "-1px",
+      "--cui-stagger": "40ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

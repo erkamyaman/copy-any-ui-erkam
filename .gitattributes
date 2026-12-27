@@ -8,3 +8,4 @@
 blocks/** linguist-vendored linguist-detectable=false
 npm/** linguist-vendored linguist-detectable=false
 tests/fixtures/** linguist-vendored linguist-detectable=false
+registry/*.json linguist-generated=true

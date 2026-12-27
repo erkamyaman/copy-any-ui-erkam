@@ -1,0 +1,149 @@
+{
+  "name": "exhale",
+  "type": "registry:theme",
+  "title": "Exhale",
+  "description": "A calm, flat breathing-exercise look where the whole screen is one colour that changes with the breath, muted sage to breathe in, warm orange to breathe out and off-white when paused, with flat concentric rings, a soft rounded sans and one big round button.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/urbanist",
+    "@fontsource/dm-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "1.375rem",
+      "background": "oklch(0.959 0.007 80.721)",
+      "foreground": "oklch(0.347 0.041 54.019)",
+      "card": "oklch(0.983 0.006 84.566)",
+      "card-foreground": "oklch(0.347 0.041 54.019)",
+      "popover": "oklch(0.983 0.006 84.566)",
+      "popover-foreground": "oklch(0.347 0.041 54.019)",
+      "primary": "oklch(0.521 0.098 126.042)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.923 0.013 82.402)",
+      "secondary-foreground": "oklch(0.347 0.041 54.019)",
+      "muted": "oklch(0.923 0.013 82.402)",
+      "muted-foreground": "oklch(0.479 0.04 58.07)",
+      "accent": "oklch(0.923 0.013 82.402)",
+      "accent-foreground": "oklch(0.347 0.041 54.019)",
+      "destructive": "oklch(0.529 0.167 33.893)",
+      "border": "oklch(0.896 0.015 80.704)",
+      "input": "oklch(0.896 0.015 80.704)",
+      "ring": "oklch(0.521 0.098 126.042)",
+      "chart-1": "oklch(0.521 0.098 126.042)",
+      "chart-2": "oklch(0.654 0.169 50.123)",
+      "chart-3": "oklch(0.521 0.089 198.042)",
+      "chart-4": "oklch(0.521 0.12 270.042)",
+      "chart-5": "oklch(0.521 0.12 342.042)",
+      "sidebar": "oklch(0.947 0.008 78.053)",
+      "sidebar-foreground": "oklch(0.347 0.041 54.019)",
+      "sidebar-primary": "oklch(0.521 0.098 126.042)",
+      "sidebar-primary-foreground": "oklch(1 0 0)",
+      "sidebar-accent": "oklch(0.923 0.013 82.402)",
+      "sidebar-accent-foreground": "oklch(0.347 0.041 54.019)",
+      "sidebar-border": "oklch(0.896 0.015 80.704)",
+      "sidebar-ring": "oklch(0.521 0.098 126.042)"
+    },
+    "dark": {
+      "background": "oklch(0.228 0.02 52.41)",
+      "foreground": "oklch(0.959 0.007 80.721)",
+      "card": "oklch(0.205 0.006 84.566)",
+      "card-foreground": "oklch(0.959 0.007 80.721)",
+      "popover": "oklch(0.205 0.006 84.566)",
+      "popover-foreground": "oklch(0.959 0.007 80.721)",
+      "primary": "oklch(0.805 0.087 122.664)",
+      "primary-foreground": "oklch(0.266 0.052 127.82)",
+      "secondary": "oklch(0.27 0.013 82.402)",
+      "secondary-foreground": "oklch(0.959 0.007 80.721)",
+      "muted": "oklch(0.27 0.013 82.402)",
+      "muted-foreground": "oklch(0.72 0.03 58.07)",
+      "accent": "oklch(0.285 0.013 82.402)",
+      "accent-foreground": "oklch(0.959 0.007 80.721)",
+      "destructive": "oklch(0.755 0.149 36.223)",
+      "border": "oklch(0.3 0.015 80.704)",
+      "input": "oklch(0.33 0.015 80.704)",
+      "ring": "oklch(0.805 0.087 122.664)",
+      "chart-1": "oklch(0.805 0.087 122.664)",
+      "chart-2": "oklch(0.654 0.169 50.123)",
+      "chart-3": "oklch(0.521 0.089 198.042)",
+      "chart-4": "oklch(0.521 0.12 270.042)",
+      "chart-5": "oklch(0.528 0.12 342.042)",
+      "sidebar": "oklch(0.2 0.008 78.053)",
+      "sidebar-foreground": "oklch(0.959 0.007 80.721)",
+      "sidebar-primary": "oklch(0.805 0.087 122.664)",
+      "sidebar-primary-foreground": "oklch(0.266 0.052 127.82)",
+      "sidebar-accent": "oklch(0.285 0.013 82.402)",
+      "sidebar-accent-foreground": "oklch(0.959 0.007 80.721)",
+      "sidebar-border": "oklch(0.3 0.015 80.704)",
+      "sidebar-ring": "oklch(0.805 0.087 122.664)"
+    },
+    "theme": {
+      "font-sans": "\"Urbanist Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Urbanist Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"DM Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "420ms",
+      "default-transition-timing-function": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "ease-cui": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/urbanist\"": {},
+    "@import \"@fontsource/dm-mono/400.css\"": {},
+    "@import \"@fontsource/dm-mono/500.css\"": {},
+    "html:root": {
+      "--font-sans": "\"Urbanist Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"Urbanist Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"DM Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "200ms",
+      "--cui-duration-base": "420ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "900ms",
+      "--cui-ease-out": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)",
+      "--cui-enter-distance": "4px",
+      "--cui-press-scale": "0.99",
+      "--cui-hover-lift": "0px",
+      "--cui-stagger": "30ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

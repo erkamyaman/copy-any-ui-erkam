@@ -1,0 +1,148 @@
+{
+  "name": "prism",
+  "type": "registry:theme",
+  "title": "Prism",
+  "description": "A crisp colour-tool look. Neutral white chrome and black ink step aside so the palette carries all the colour, set in a geometric sans with a mono for values, on 14px corners.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/red-hat-display",
+    "@fontsource-variable/red-hat-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.75rem",
+      "background": "oklch(1 0 0)",
+      "foreground": "oklch(0.178 0 0)",
+      "card": "oklch(0.97 0 0)",
+      "card-foreground": "oklch(0.178 0 0)",
+      "popover": "oklch(0.97 0 0)",
+      "popover-foreground": "oklch(0.178 0 0)",
+      "primary": "oklch(0.178 0 0)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.946 0 0)",
+      "secondary-foreground": "oklch(0.178 0 0)",
+      "muted": "oklch(0.946 0 0)",
+      "muted-foreground": "oklch(0.475 0 0)",
+      "accent": "oklch(0.946 0 0)",
+      "accent-foreground": "oklch(0.178 0 0)",
+      "destructive": "oklch(0.538 0.2 29.065)",
+      "border": "oklch(0.922 0 0)",
+      "input": "oklch(0.922 0 0)",
+      "ring": "oklch(0.178 0 0)",
+      "chart-1": "oklch(0.178 0 0)",
+      "chart-2": "oklch(0.5 0.107 72)",
+      "chart-3": "oklch(0.5 0.12 144)",
+      "chart-4": "oklch(0.5 0.089 216)",
+      "chart-5": "oklch(0.5 0.12 288)",
+      "sidebar": "oklch(0.984 0 0)",
+      "sidebar-foreground": "oklch(0.178 0 0)",
+      "sidebar-primary": "oklch(0.178 0 0)",
+      "sidebar-primary-foreground": "oklch(1 0 0)",
+      "sidebar-accent": "oklch(0.946 0 0)",
+      "sidebar-accent-foreground": "oklch(0.178 0 0)",
+      "sidebar-border": "oklch(0.922 0 0)",
+      "sidebar-ring": "oklch(0.178 0 0)"
+    },
+    "dark": {
+      "background": "oklch(0.178 0 0)",
+      "foreground": "oklch(0.961 0 0)",
+      "card": "oklch(0.218 0 0)",
+      "card-foreground": "oklch(0.961 0 0)",
+      "popover": "oklch(0.205 0 0)",
+      "popover-foreground": "oklch(0.961 0 0)",
+      "primary": "oklch(0.961 0 0)",
+      "primary-foreground": "oklch(0.178 0 0)",
+      "secondary": "oklch(0.27 0 0)",
+      "secondary-foreground": "oklch(0.961 0 0)",
+      "muted": "oklch(0.27 0 0)",
+      "muted-foreground": "oklch(0.72 0 0)",
+      "accent": "oklch(0.285 0 0)",
+      "accent-foreground": "oklch(0.961 0 0)",
+      "destructive": "oklch(0.734 0.163 25.784)",
+      "border": "oklch(0.3 0 0)",
+      "input": "oklch(0.33 0 0)",
+      "ring": "oklch(0.961 0 0)",
+      "chart-1": "oklch(0.961 0 0)",
+      "chart-2": "oklch(0.5 0.107 72)",
+      "chart-3": "oklch(0.5 0.12 144)",
+      "chart-4": "oklch(0.5 0.089 216)",
+      "chart-5": "oklch(0.5 0.12 288)",
+      "sidebar": "oklch(0.2 0 0)",
+      "sidebar-foreground": "oklch(0.961 0 0)",
+      "sidebar-primary": "oklch(0.961 0 0)",
+      "sidebar-primary-foreground": "oklch(0.178 0 0)",
+      "sidebar-accent": "oklch(0.285 0 0)",
+      "sidebar-accent-foreground": "oklch(0.961 0 0)",
+      "sidebar-border": "oklch(0.3 0 0)",
+      "sidebar-ring": "oklch(0.961 0 0)"
+    },
+    "theme": {
+      "font-sans": "\"Red Hat Display Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Red Hat Display Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"Red Hat Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "260ms",
+      "default-transition-timing-function": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "ease-cui": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/red-hat-display\"": {},
+    "@import \"@fontsource-variable/red-hat-mono\"": {},
+    "html:root": {
+      "--font-sans": "\"Red Hat Display Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"Red Hat Display Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"Red Hat Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "120ms",
+      "--cui-duration-base": "260ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "520ms",
+      "--cui-ease-out": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)",
+      "--cui-enter-distance": "8px",
+      "--cui-press-scale": "0.97",
+      "--cui-hover-lift": "-1px",
+      "--cui-stagger": "40ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

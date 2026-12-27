@@ -109,7 +109,8 @@ Got a look you love? Share it.
 1. **Propose it** with the [design submission form](https://github.com/poyrazavsever/copy-any-ui/issues/new?template=design_submission.yml). This step is optional, but it's the fastest way to get feedback before you write the whole file.
 2. **Add** `designs/<name>/DESIGN.md`. The folder name is what people type in `copy-any-ui apply <name>`: lower-case letters, digits and dashes, at most 64 characters.
 3. **Try it** on an app of your own: `cargo run -- apply ./designs/<name>/DESIGN.md --cwd ../my-app`.
-4. **Open a pull request** with a screenshot in light and dark mode.
+4. **Refresh the shadcn registry** with `cargo test --test registry -- --ignored`. Commit the generated files in `registry/` alongside your design. If you rename or remove a design, delete its old JSON file too. Run `cargo test --test registry` to check for stale files.
+5. **Open a pull request** with a screenshot in light and dark mode.
 
 ### The DESIGN.md
 

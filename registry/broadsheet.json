@@ -1,0 +1,157 @@
+{
+  "name": "broadsheet",
+  "type": "registry:theme",
+  "title": "Broadsheet",
+  "description": "A quiet-news front page on warm newsprint, with a high-contrast serif masthead whose O is a waxing moon, justified columns and a drop cap.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/source-serif-4",
+    "@fontsource-variable/playfair-display",
+    "@fontsource/ibm-plex-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.125rem",
+      "background": "oklch(0.913 0.017 88.004)",
+      "foreground": "oklch(0.193 0.005 67.517)",
+      "card": "oklch(0.952 0.015 90.236)",
+      "card-foreground": "oklch(0.193 0.005 67.517)",
+      "popover": "oklch(0.952 0.015 90.236)",
+      "popover-foreground": "oklch(0.193 0.005 67.517)",
+      "primary": "oklch(0.193 0.005 67.517)",
+      "primary-foreground": "oklch(0.952 0.015 90.236)",
+      "secondary": "oklch(0.877 0.016 87.69)",
+      "secondary-foreground": "oklch(0.193 0.005 67.517)",
+      "muted": "oklch(0.877 0.016 87.69)",
+      "muted-foreground": "oklch(0.456 0.018 80.626)",
+      "accent": "oklch(0.877 0.016 87.69)",
+      "accent-foreground": "oklch(0.193 0.005 67.517)",
+      "destructive": "oklch(0.468 0.166 28.874)",
+      "border": "oklch(0.827 0.016 87.21)",
+      "input": "oklch(0.827 0.016 87.21)",
+      "ring": "oklch(0.193 0.005 67.517)",
+      "chart-1": "oklch(0.193 0.005 67.517)",
+      "chart-2": "oklch(0.428 0.125 265.204)",
+      "chart-3": "oklch(0.5 0.12 139.517)",
+      "chart-4": "oklch(0.5 0.087 211.517)",
+      "chart-5": "oklch(0.5 0.12 355.517)",
+      "sidebar": "oklch(0.899 0.017 87.881)",
+      "sidebar-foreground": "oklch(0.193 0.005 67.517)",
+      "sidebar-primary": "oklch(0.193 0.005 67.517)",
+      "sidebar-primary-foreground": "oklch(0.952 0.015 90.236)",
+      "sidebar-accent": "oklch(0.877 0.016 87.69)",
+      "sidebar-accent-foreground": "oklch(0.193 0.005 67.517)",
+      "sidebar-border": "oklch(0.827 0.016 87.21)",
+      "sidebar-ring": "oklch(0.193 0.005 67.517)"
+    },
+    "dark": {
+      "background": "oklch(0.164 0.004 84.593)",
+      "foreground": "oklch(0.926 0.021 88.724)",
+      "card": "oklch(0.205 0.015 90.236)",
+      "card-foreground": "oklch(0.926 0.021 88.724)",
+      "popover": "oklch(0.205 0.015 90.236)",
+      "popover-foreground": "oklch(0.926 0.021 88.724)",
+      "primary": "oklch(0.926 0.021 88.724)",
+      "primary-foreground": "oklch(0.184 0.005 67.497)",
+      "secondary": "oklch(0.27 0.016 87.69)",
+      "secondary-foreground": "oklch(0.926 0.021 88.724)",
+      "muted": "oklch(0.27 0.016 87.69)",
+      "muted-foreground": "oklch(0.72 0.018 80.626)",
+      "accent": "oklch(0.285 0.016 87.69)",
+      "accent-foreground": "oklch(0.926 0.021 88.724)",
+      "destructive": "oklch(0.733 0.164 28.725)",
+      "border": "oklch(0.3 0.016 87.21)",
+      "input": "oklch(0.33 0.016 87.21)",
+      "ring": "oklch(0.926 0.021 88.724)",
+      "chart-1": "oklch(0.926 0.021 88.724)",
+      "chart-2": "oklch(0.488 0.125 265.204)",
+      "chart-3": "oklch(0.5 0.12 139.517)",
+      "chart-4": "oklch(0.5 0.087 211.517)",
+      "chart-5": "oklch(0.5 0.12 355.517)",
+      "sidebar": "oklch(0.2 0.017 87.881)",
+      "sidebar-foreground": "oklch(0.926 0.021 88.724)",
+      "sidebar-primary": "oklch(0.926 0.021 88.724)",
+      "sidebar-primary-foreground": "oklch(0.184 0.005 67.497)",
+      "sidebar-accent": "oklch(0.285 0.016 87.69)",
+      "sidebar-accent-foreground": "oklch(0.926 0.021 88.724)",
+      "sidebar-border": "oklch(0.3 0.016 87.21)",
+      "sidebar-ring": "oklch(0.926 0.021 88.724)"
+    },
+    "theme": {
+      "font-sans": "\"Source Serif 4 Variable\", ui-serif, Georgia, serif",
+      "font-heading": "\"Playfair Display Variable\", ui-serif, Georgia, serif",
+      "font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "420ms",
+      "default-transition-timing-function": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "ease-cui": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/source-serif-4\"": {},
+    "@import \"@fontsource-variable/playfair-display\"": {},
+    "@import \"@fontsource/ibm-plex-mono/400.css\"": {},
+    "@import \"@fontsource/ibm-plex-mono/500.css\"": {},
+    "@import \"@fontsource/ibm-plex-mono/600.css\"": {},
+    "html:root": {
+      "--font-sans": "\"Source Serif 4 Variable\", ui-serif, Georgia, serif",
+      "--font-heading": "\"Playfair Display Variable\", ui-serif, Georgia, serif",
+      "--font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "@layer base": {
+      "h1, h2, h3, h4": {
+        "font-family": "var(--font-heading)"
+      }
+    },
+    ":root": {
+      "--cui-duration-fast": "200ms",
+      "--cui-duration-base": "420ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "900ms",
+      "--cui-ease-out": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)",
+      "--cui-enter-distance": "4px",
+      "--cui-press-scale": "0.99",
+      "--cui-hover-lift": "0px",
+      "--cui-stagger": "30ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

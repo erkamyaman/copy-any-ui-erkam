@@ -1,0 +1,150 @@
+{
+  "name": "relay",
+  "type": "registry:theme",
+  "title": "Relay",
+  "description": "A dense near-black developer playground with hairline panels and square-ish corners, one magenta-to-violet glow behind the input area, a teal action button, green checkboxes and monospace JSON. Technical and quiet, with exactly two loud colours.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/ibm-plex-sans",
+    "@fontsource/ibm-plex-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.375rem",
+      "background": "oklch(1 0 0)",
+      "foreground": "oklch(0.202 0.01 285.483)",
+      "card": "oklch(1 0 0)",
+      "card-foreground": "oklch(0.202 0.01 285.483)",
+      "popover": "oklch(1 0 0)",
+      "popover-foreground": "oklch(0.202 0.01 285.483)",
+      "primary": "oklch(0.521 0.092 180.956)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.965 0.013 285.414)",
+      "secondary-foreground": "oklch(0.202 0.01 285.483)",
+      "muted": "oklch(0.965 0.013 285.414)",
+      "muted-foreground": "oklch(0.52 0.016 285.989)",
+      "accent": "oklch(0.955 0.013 285.414)",
+      "accent-foreground": "oklch(0.202 0.01 285.483)",
+      "destructive": "oklch(0.538 0.189 26.399)",
+      "border": "oklch(0.915 0.014 285.473)",
+      "input": "oklch(0.9 0.014 285.473)",
+      "ring": "oklch(0.521 0.092 180.956)",
+      "chart-1": "oklch(0.521 0.092 180.956)",
+      "chart-2": "oklch(0.643 0.227 359.01)",
+      "chart-3": "oklch(0.651 0.168 152.874)",
+      "chart-4": "oklch(0.669 0.132 251.748)",
+      "chart-5": "oklch(0.687 0.146 323.748)",
+      "sidebar": "oklch(0.98 0.01 285.532)",
+      "sidebar-foreground": "oklch(0.202 0.01 285.483)",
+      "sidebar-primary": "oklch(0.521 0.092 180.956)",
+      "sidebar-primary-foreground": "oklch(1 0 0)",
+      "sidebar-accent": "oklch(0.955 0.013 285.414)",
+      "sidebar-accent-foreground": "oklch(0.202 0.01 285.483)",
+      "sidebar-border": "oklch(0.915 0.014 285.473)",
+      "sidebar-ring": "oklch(0.521 0.092 180.956)"
+    },
+    "dark": {
+      "background": "oklch(0.175 0.008 285.52)",
+      "foreground": "oklch(0.962 0.004 286.325)",
+      "card": "oklch(0.211 0.01 285.532)",
+      "card-foreground": "oklch(0.962 0.004 286.325)",
+      "popover": "oklch(0.211 0.01 285.532)",
+      "popover-foreground": "oklch(0.962 0.004 286.325)",
+      "primary": "oklch(0.813 0.146 179.748)",
+      "primary-foreground": "oklch(0.237 0.036 182.849)",
+      "secondary": "oklch(0.251 0.013 285.414)",
+      "secondary-foreground": "oklch(0.962 0.004 286.325)",
+      "muted": "oklch(0.251 0.013 285.414)",
+      "muted-foreground": "oklch(0.709 0.016 285.989)",
+      "accent": "oklch(0.251 0.013 285.414)",
+      "accent-foreground": "oklch(0.962 0.004 286.325)",
+      "destructive": "oklch(0.712 0.181 22.839)",
+      "border": "oklch(0.292 0.014 285.473)",
+      "input": "oklch(0.292 0.014 285.473)",
+      "ring": "oklch(0.813 0.146 179.748)",
+      "chart-1": "oklch(0.813 0.146 179.748)",
+      "chart-2": "oklch(0.643 0.227 359.01)",
+      "chart-3": "oklch(0.77 0.181 152.874)",
+      "chart-4": "oklch(0.75 0.132 251.748)",
+      "chart-5": "oklch(0.75 0.146 323.748)",
+      "sidebar": "oklch(0.211 0.01 285.532)",
+      "sidebar-foreground": "oklch(0.962 0.004 286.325)",
+      "sidebar-primary": "oklch(0.813 0.146 179.748)",
+      "sidebar-primary-foreground": "oklch(0.237 0.036 182.849)",
+      "sidebar-accent": "oklch(0.251 0.013 285.414)",
+      "sidebar-accent-foreground": "oklch(0.962 0.004 286.325)",
+      "sidebar-border": "oklch(0.292 0.014 285.473)",
+      "sidebar-ring": "oklch(0.813 0.146 179.748)"
+    },
+    "theme": {
+      "font-sans": "\"IBM Plex Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"IBM Plex Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "220ms",
+      "default-transition-timing-function": "cubic-bezier(0.2, 0, 0, 1)",
+      "ease-cui": "cubic-bezier(0.2, 0, 0, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/ibm-plex-sans\"": {},
+    "@import \"@fontsource/ibm-plex-mono/400.css\"": {},
+    "@import \"@fontsource/ibm-plex-mono/500.css\"": {},
+    "@import \"@fontsource/ibm-plex-mono/600.css\"": {},
+    "html:root": {
+      "--font-sans": "\"IBM Plex Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"IBM Plex Sans Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "120ms",
+      "--cui-duration-base": "220ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "400ms",
+      "--cui-ease-out": "cubic-bezier(0.2, 0, 0, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.012, 0.044, 0.089, 0.143, 0.201, 0.262, 0.323, 0.382, 0.439, 0.493, 0.543, 0.59, 0.634, 0.673, 0.709, 0.742, 0.771, 0.798, 0.822, 0.843, 0.862, 0.878, 0.893, 0.906, 0.918, 0.928, 0.937, 0.945, 0.952, 0.958, 0.964, 1)",
+      "--cui-enter-distance": "4px",
+      "--cui-press-scale": "0.99",
+      "--cui-hover-lift": "0px",
+      "--cui-stagger": "30ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}

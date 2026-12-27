@@ -1,0 +1,148 @@
+{
+  "name": "guild",
+  "type": "registry:theme",
+  "title": "Guild",
+  "description": "A high-contrast black careers section with a big rolling role count, electric blue actions, sage team tags, mono salary bands and rows that open into an inline application.",
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "dependencies": [
+    "@fontsource-variable/schibsted-grotesk",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "cssVars": {
+    "light": {
+      "radius": "0.75rem",
+      "background": "oklch(0.967 0.005 95.1)",
+      "foreground": "oklch(0.154 0 0)",
+      "card": "oklch(1 0 0)",
+      "card-foreground": "oklch(0.154 0 0)",
+      "popover": "oklch(1 0 0)",
+      "popover-foreground": "oklch(0.154 0 0)",
+      "primary": "oklch(0.485 0.234 268.105)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.965 0 0)",
+      "secondary-foreground": "oklch(0.154 0 0)",
+      "muted": "oklch(0.965 0 0)",
+      "muted-foreground": "oklch(0.48 0.008 106.692)",
+      "accent": "oklch(0.955 0 0)",
+      "accent-foreground": "oklch(0.154 0 0)",
+      "destructive": "oklch(0.54 0.182 28.155)",
+      "border": "oklch(0.9 0.008 91.489)",
+      "input": "oklch(0.9 0 0)",
+      "ring": "oklch(0.485 0.234 268.105)",
+      "chart-1": "oklch(0.485 0.234 268.105)",
+      "chart-2": "oklch(0.639 0.058 137.899)",
+      "chart-3": "oklch(0.555 0.24 340.779)",
+      "chart-4": "oklch(0.555 0.141 52.779)",
+      "chart-5": "oklch(0.555 0.139 124.779)",
+      "sidebar": "oklch(0.98 0 0)",
+      "sidebar-foreground": "oklch(0.154 0 0)",
+      "sidebar-primary": "oklch(0.485 0.234 268.105)",
+      "sidebar-primary-foreground": "oklch(1 0 0)",
+      "sidebar-accent": "oklch(0.955 0 0)",
+      "sidebar-accent-foreground": "oklch(0.154 0 0)",
+      "sidebar-border": "oklch(0.9 0.008 91.489)",
+      "sidebar-ring": "oklch(0.485 0.234 268.105)"
+    },
+    "dark": {
+      "background": "oklch(0.154 0 0)",
+      "foreground": "oklch(0.967 0.003 106.449)",
+      "card": "oklch(0.196 0 0)",
+      "card-foreground": "oklch(0.967 0.003 106.449)",
+      "popover": "oklch(0.196 0 0)",
+      "popover-foreground": "oklch(0.967 0.003 106.449)",
+      "primary": "oklch(0.555 0.243 268.779)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.239 0 0)",
+      "secondary-foreground": "oklch(0.967 0.003 106.449)",
+      "muted": "oklch(0.239 0 0)",
+      "muted-foreground": "oklch(0.695 0.007 106.585)",
+      "accent": "oklch(0.239 0 0)",
+      "accent-foreground": "oklch(0.967 0.003 106.449)",
+      "destructive": "oklch(0.709 0.183 27.67)",
+      "border": "oklch(0.269 0 0)",
+      "input": "oklch(0.269 0 0)",
+      "ring": "oklch(0.555 0.243 268.779)",
+      "chart-1": "oklch(0.555 0.243 268.779)",
+      "chart-2": "oklch(0.79 0.058 137.899)",
+      "chart-3": "oklch(0.555 0.24 340.779)",
+      "chart-4": "oklch(0.555 0.141 52.779)",
+      "chart-5": "oklch(0.555 0.139 124.779)",
+      "sidebar": "oklch(0.196 0 0)",
+      "sidebar-foreground": "oklch(0.967 0.003 106.449)",
+      "sidebar-primary": "oklch(0.555 0.243 268.779)",
+      "sidebar-primary-foreground": "oklch(1 0 0)",
+      "sidebar-accent": "oklch(0.239 0 0)",
+      "sidebar-accent-foreground": "oklch(0.967 0.003 106.449)",
+      "sidebar-border": "oklch(0.269 0 0)",
+      "sidebar-ring": "oklch(0.555 0.243 268.779)"
+    },
+    "theme": {
+      "font-sans": "\"Schibsted Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Schibsted Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "font-mono": "\"JetBrains Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "default-transition-duration": "240ms",
+      "default-transition-timing-function": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "ease-cui": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "ease-cui-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "ease-cui-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)"
+    }
+  },
+  "css": {
+    "@import \"@fontsource-variable/schibsted-grotesk\"": {},
+    "@import \"@fontsource-variable/jetbrains-mono\"": {},
+    "html:root": {
+      "--font-sans": "\"Schibsted Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-heading": "\"Schibsted Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
+      "--font-mono": "\"JetBrains Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    ":root": {
+      "--cui-duration-fast": "120ms",
+      "--cui-duration-base": "240ms",
+      "--cui-delay": "0ms",
+      "--cui-duration-slow": "420ms",
+      "--cui-ease-out": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "--cui-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "--cui-ease-spring": "linear(0, 0.022, 0.078, 0.156, 0.247, 0.344, 0.44, 0.533, 0.618, 0.696, 0.764, 0.822, 0.872, 0.913, 0.946, 0.971, 0.991, 1.006, 1.016, 1.023, 1.027, 1.028, 1.028, 1.027, 1.025, 1.023, 1.02, 1.017, 1.015, 1.012, 1.01, 1.008, 1)",
+      "--cui-enter-distance": "8px",
+      "--cui-press-scale": "0.97",
+      "--cui-hover-lift": "-1px",
+      "--cui-stagger": "40ms"
+    },
+    "@keyframes cui-enter": {
+      "from": {
+        "opacity": "0",
+        "transform": "translateY(var(--cui-enter-distance))"
+      }
+    },
+    "@utility cui-hover": {
+      "transition-property": "transform, box-shadow, background-color, border-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-out)",
+      "&:hover": {
+        "transform": "translateY(var(--cui-hover-lift))"
+      }
+    },
+    "@utility cui-press": {
+      "transition-property": "transform, background-color, color",
+      "transition-duration": "var(--cui-duration-fast)",
+      "transition-timing-function": "var(--cui-ease-spring)",
+      "&:active": {
+        "transform": "scale(var(--cui-press-scale))"
+      }
+    },
+    "@utility cui-enter": {
+      "animation": "cui-enter var(--cui-duration-slow) var(--cui-ease-spring) both",
+      "animation-delay": "calc(var(--cui-delay) + var(--cui-index, 0) * var(--cui-stagger))"
+    },
+    "@media (prefers-reduced-motion: reduce)": {
+      ":root": {
+        "--cui-enter-distance": "0px",
+        "--cui-press-scale": "1",
+        "--cui-hover-lift": "0px",
+        "--cui-stagger": "0ms",
+        "--cui-delay": "0ms",
+        "--cui-duration-slow": "var(--cui-duration-fast)"
+      }
+    }
+  }
+}
